@@ -1,0 +1,8 @@
+snapshot-cleanup/
++-- provider.tf
++-- variables.tf
++-- main.tf
++-- lambda_function.py
++-- README.md
++-- diagram.md (Mermaid)
++-- .gitignore
